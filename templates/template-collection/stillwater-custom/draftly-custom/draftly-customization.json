@@ -1,0 +1,14 @@
+{
+  "slug": "stillwater",
+  "mode": "spa",
+  "title": "STILLWATER — Breathing App",
+  "replacements": [],
+  "assetOverrides": [],
+  "assetSlots": [],
+  "contentEdits": {},
+  "mediaEdits": {},
+  "elementUiStyles": {},
+  "brand": {},
+  "exportedAt": "2026-11-26T16:12:04.309Z",
+  "readme": "Open index.html in a browser, or run npm install && npm run build in the preset folder. Theme and copy load from draftly-custom/."
+}

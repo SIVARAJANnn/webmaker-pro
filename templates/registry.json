@@ -12,6 +12,17 @@
         "webmaker-reactthreefiber",
         "webmaker-drei"
       ]
+    },
+    {
+      "id": "template-collection",
+      "name": "Interactive Template Collection",
+      "source": "User-provided Draftly exports with Webmaker Pro collection integration",
+      "license": "Upstream terms apply. See bundled template notices.",
+      "framework": "Static HTML, CSS and JavaScript",
+      "skills": [
+        "webmaker"
+      ],
+      "preview": "https://sivarajannn.github.io/webmaker-pro/"
     }
   ]
 }

@@ -168,6 +168,10 @@ Prefer code? Run `npm run dev --prefix templates/product-showcase`. Form 01 incl
 
 [Studio, exports and maintenance →](docs/OPERATIONS.md)
 
+### Interactive Template Collection
+
+[Open the GitHub Pages preview](https://sivarajannn.github.io/webmaker-pro/) to explore 12 templates on 17 pages, with Vanta last. The [collection source and local preview instructions](templates/template-collection/README.md) are included in Webmaker Pro.
+
 ## Inside the repository
 
 | Path | Contents |
